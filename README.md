@@ -23,7 +23,6 @@
 
 ## 📊 Statistik GitHub
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=jiwhwhnbagwhvev-sys&show_icons=true&theme=radical)
 
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=jiwhwhnbagwhvev-sys&theme=radical)
 
