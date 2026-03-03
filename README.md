@@ -17,7 +17,7 @@
 
 ## 🚀 Tech Stack
 
-<img src="https://skillicons.dev/icons?i=linux,bash,python,git,github" />
+<img src="https://skillicons.dev/icons?i=linux,python,git,github" />
 
 ---
 
