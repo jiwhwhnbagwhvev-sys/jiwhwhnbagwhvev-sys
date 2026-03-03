@@ -9,7 +9,7 @@
 ## 🧠 Tentang Saya
 
 - 🔥 Nama: Pecinta HP Kentang
-- 💻 Fokus: Linux & Script
+- 💻 Fokus: Termux, Linux & Script
 - 🚀 Proyek: Automation Tools
 - ☕ Moto: Ngoding walau HP kentang 😎
 
